@@ -85,3 +85,5 @@ Jika prototipe ini disetujui klien untuk skala penuh (1.000+ dokumen/hari), beri
 * **Asynchronous Processing:** Menggunakan Celery + Redis agar pemrosesan ratusan dokumen tidak memblokir antarmuka pengguna.
 * **WhatsApp Bot Integration:** Supir logistik cukup memfoto Surat Jalan lewat WhatsApp di lokasi bongkar muat, dan data langsung masuk ke *dashboard* admin.
 * **ERP Webhook Connector:** Mengganti proses *export* Excel manual dengan integrasi API langsung ke SAP / Odoo / Accurate.
+
+---
